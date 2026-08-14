@@ -19,7 +19,7 @@ My open source work is split into a few categories:
 - [Benchopt](https://github.com/benchopt/benchopt), a framework for benchmarking
   optimization algorithms (and more)
 
-## Visualization, Presentation, and Productivity
+### Visualization, Presentation, and Productivity
 
 - [Moloch](https://github.com/jolars/moloch), a LaTeX beamer theme for
   presentations
@@ -34,7 +34,7 @@ My open source work is split into a few categories:
   [R](https://github.com/jolars/qualpalr).
 - [Tomat](https://github.com/jolars/tomat), a Pomodoro timer for the terminal
 
-## Formatters, Linters, and Language Servers
+### Formatters, Linters, and Language Servers
 
 - [Panache](https://github.com/jolars/panache), a language server, formatter,
   and linter for Markdown and many of its variants (e.g. Quarto, R Markdown,
