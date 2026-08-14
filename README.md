@@ -1,4 +1,4 @@
-## Hi, 👋 I am Johan Larsson
+## Hello! 👋
 
 I am a postdoc at the [Department of Mathematical Sciences at the University of Copenhagen](https://math.ku.dk). 
 
