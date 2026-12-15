@@ -18,7 +18,8 @@ My open source work is split into a few categories:
   of public research datasets
 - [Metewand](https://github.com/jolars/metewand), a framework for benchmarking
   computational methods
-- [LazyMatrix](https://github.com/jolars/lazymatrix), a
+- [LazyMatrix](https://github.com/jolars/lazymatrix), lazy normalization of
+  design matrices
 - [Caugi](https://github.com/frederikfabriciusbjerre/caugi), an R package for
   causal graphs
 
