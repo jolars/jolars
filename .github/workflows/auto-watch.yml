@@ -1,0 +1,35 @@
+name: Auto-watch
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: Include eligible repositories created before the last successful scheduled run
+        type: boolean
+        default: false
+      dry-run:
+        description: Preview subscription changes without applying them
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: auto-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    permissions:
+      actions: write # Re-enable the schedule before GitHub disables it for inactivity.
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: Jubstaaa/auto-watch@24abe2c79e6911df94dde23a9fd074ad29e2ca53 # v1.1.1
+        with:
+          token: ${{ secrets.AUTO_WATCH_TOKEN }}
+          backfill: ${{ inputs.backfill || false }}
+          dry-run: ${{ inputs.dry-run || false }}
